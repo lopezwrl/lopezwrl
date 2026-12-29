@@ -7,6 +7,10 @@
 </a>
 
 <p align="center">
+  <a href="https://wigvanny-loreny.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-wigvanny--loreny.vercel.app-00F5D4?style=for-the-badge&logo=vercel&logoColor=000000" alt="Portfólio Wigvanny Loreny" /></a>
+</p>
+
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/system-scan?username=lopezwrl&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F187351217%3Fu%3Ddf99f00c371326f34ecba5ba7e22f37d628d29ed%26v%3D4&style=terminal&v=oss-system-scan-2&mode=light" />
   <img src="https://www.gitskins.com/api/section/system-scan?username=lopezwrl&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F187351217%3Fu%3Ddf99f00c371326f34ecba5ba7e22f37d628d29ed%26v%3D4&style=terminal&v=oss-system-scan-2&mode=dark" width="860" alt="varredura de sistema animada do mantenedor lopezwrl" />
@@ -135,4 +139,4 @@
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=lopezwrl&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F187351217%3Fu%3Ddf99f00c371326f34ecba5ba7e22f37d628d29ed%26v%3D4&v=oss-social-2&mode=light" />
   <img src="https://www.gitskins.com/api/section/social?username=lopezwrl&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F187351217%3Fu%3Ddf99f00c371326f34ecba5ba7e22f37d628d29ed%26v%3D4&v=oss-social-2&mode=dark" width="100%" alt="links da comunidade lopezwrl" />
 </picture></p>
-<p align="center"><a href="https://github.com/lopezwrl">GitHub</a></p>
+<p align="center"><a href="https://wigvanny-loreny.vercel.app/">Portfólio</a> · <a href="https://github.com/lopezwrl">GitHub</a></p>
